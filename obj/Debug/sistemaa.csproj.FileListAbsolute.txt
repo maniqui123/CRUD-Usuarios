@@ -1,0 +1,13 @@
+C:\Users\Alex\source\repos\sistemaa\sistemaa\bin\Debug\sistemaa.exe.config
+C:\Users\Alex\source\repos\sistemaa\sistemaa\bin\Debug\sistemaa.exe
+C:\Users\Alex\source\repos\sistemaa\sistemaa\bin\Debug\sistemaa.pdb
+C:\Users\Alex\source\repos\sistemaa\sistemaa\bin\Debug\MySql.Data.dll
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.csproj.AssemblyReference.cache
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.frmregistro.resources
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.Properties.Resources.resources
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.csproj.GenerateResource.cache
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.csproj.CoreCompileInputs.cache
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.csproj.Up2Date
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.exe
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.pdb
+C:\Users\Alex\source\repos\sistemaa\sistemaa\obj\Debug\sistemaa.exe.config
